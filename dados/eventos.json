@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-11-29T20:04:28.530Z",
-  "totalEventos": 139,
+  "atualizadoEm": "2026-11-30T06:52:37.882Z",
+  "totalEventos": 136,
   "fontes": [
     {
       "id": "distrito-anhembi",
       "fonte": "Distrito Anhembi",
       "eventos": 9,
-      "ms": 4949,
+      "ms": 4890,
       "erro": "Nenhum evento lido (site bloqueou a coleta ou mudou de layout)",
       "reaproveitados": 9,
       "desatualizadaDesde": "2026-11-24T20:05:19.976Z"
@@ -15,229 +15,39 @@
       "id": "eventseye",
       "fonte": "EventsEye (feiras no Brasil)",
       "eventos": 88,
-      "ms": 20439,
+      "ms": 19563,
       "erro": null
     },
     {
       "id": "expo-center-norte",
       "fonte": "Expo Center Norte",
       "eventos": 3,
-      "ms": 1191,
+      "ms": 505,
       "erro": null
     },
     {
       "id": "pro-magno",
       "fonte": "Pro Magno Centro de Eventos",
-      "eventos": 48,
-      "ms": 2195,
+      "eventos": 47,
+      "ms": 1549,
       "erro": null
     },
     {
       "id": "sao-paulo-expo",
       "fonte": "São Paulo Expo",
       "eventos": 6,
-      "ms": 1427,
+      "ms": 1464,
       "erro": null
     },
     {
       "id": "transamerica-expo",
       "fonte": "Transamerica Expo Center",
       "eventos": 2,
-      "ms": 1162,
+      "ms": 1156,
       "erro": null
     }
   ],
   "eventos": [
-    {
-      "id": "distrito-anhembi:metodocis|2026-11-26",
-      "nome": "MÉTODO CIS",
-      "descricao": "Imersão de três dias em inteligência emocional e desenvolvimento humano, baseada no método Coaching Integral Sistêmico.",
-      "dataInicio": "2026-11-26",
-      "dataFim": "2026-11-28",
-      "textoData": "26 - 28 nov",
-      "espaco": "Distrito Anhembi",
-      "link": "https://distritoanhembi.com.br/events/metodo-cis-3/",
-      "local": {
-        "nome": "Distrito Anhembi",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "fonte": {
-        "id": "distrito-anhembi",
-        "nome": "Distrito Anhembi",
-        "url": "https://distritoanhembi.com.br/agenda/",
-        "agregador": false
-      },
-      "fonteDominio": "distritoanhembi.com.br",
-      "score": 15,
-      "faixa": "baixo",
-      "confianca": "alta",
-      "tipo": "Evento",
-      "sinais": [],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 0,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 0,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 10,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 5,
-          "teto": 8
-        }
-      ],
-      "porte": 0,
-      "alcance": 0,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 3,
-      "faltamDias": -3,
-      "janela": "passou",
-      "acionavel": false
-    },
-    {
-      "id": "pro-magno:expotea|2026-11-27",
-      "nome": "EXPO TEA",
-      "descricao": "",
-      "dataInicio": "2026-11-27",
-      "dataFim": "2026-11-29",
-      "textoData": "27-29/Novembro/2026",
-      "espaco": "Pro Magno",
-      "link": "https://www.promagno.com.br/evento/expo-tea/",
-      "local": {
-        "nome": "Pro Magno Centro de Eventos",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "fonte": {
-        "id": "pro-magno",
-        "nome": "Pro Magno Centro de Eventos",
-        "url": "https://www.promagno.com.br/",
-        "agregador": false
-      },
-      "fonteDominio": "promagno.com.br",
-      "score": 27,
-      "faixa": "baixo",
-      "confianca": "baixa",
-      "tipo": "Feira",
-      "sinais": [],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 0,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 0,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 22,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 5,
-          "teto": 8
-        }
-      ],
-      "porte": 0,
-      "alcance": 0,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 3,
-      "faltamDias": -2,
-      "janela": "passou",
-      "acionavel": false
-    },
-    {
-      "id": "distrito-anhembi:skyfitsummit|2026-11-28",
-      "nome": "SKYFIT SUMMIT 2026",
-      "descricao": "A convenção anual da rede de academias Skyfit reúne franqueados de todo o Brasil para alinhar resultados e metas para 2027.",
-      "dataInicio": "2026-11-28",
-      "dataFim": "2026-11-28",
-      "textoData": "28 nov",
-      "espaco": "Distrito Anhembi",
-      "link": "https://distritoanhembi.com.br/events/skyfit-summit-2026/",
-      "local": {
-        "nome": "Distrito Anhembi",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "fonte": {
-        "id": "distrito-anhembi",
-        "nome": "Distrito Anhembi",
-        "url": "https://distritoanhembi.com.br/agenda/",
-        "agregador": false
-      },
-      "fonteDominio": "distritoanhembi.com.br",
-      "score": 72,
-      "faixa": "alto",
-      "confianca": "alta",
-      "tipo": "Encontro corporativo",
-      "sinais": [
-        "Nacional",
-        "Brasil",
-        "Convenção de rede"
-      ],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 0,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 25,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 22,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 25,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 0,
-          "teto": 8
-        }
-      ],
-      "porte": 0,
-      "alcance": 25,
-      "mercado": 22,
-      "publicoEstimado": null,
-      "diasDeEvento": 1,
-      "faltamDias": -1,
-      "janela": "passou",
-      "acionavel": false
-    },
     {
       "id": "transamerica-expo:bgex|2026-11-28",
       "nome": "BGEX 2026",
@@ -299,7 +109,7 @@
       "mercado": 24,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": -1,
+      "faltamDias": -2,
       "janela": "passou",
       "acionavel": false
     },
@@ -361,7 +171,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 2,
+      "faltamDias": 1,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -425,7 +235,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 4,
+      "faltamDias": 3,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -487,7 +297,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 6,
+      "faltamDias": 5,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -551,7 +361,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 6,
+      "faltamDias": 5,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -615,7 +425,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 6,
+      "faltamDias": 5,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -677,7 +487,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 7,
+      "faltamDias": 6,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -742,7 +552,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 11,
+      "faltamDias": 10,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -804,7 +614,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 11,
+      "faltamDias": 10,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -866,7 +676,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 13,
+      "faltamDias": 12,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -930,7 +740,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 13,
+      "faltamDias": 12,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -992,7 +802,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 14,
+      "faltamDias": 13,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -1054,7 +864,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 20,
+      "faltamDias": 19,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -1090,7 +900,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 20,
+      "faltamDias": 19,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -1152,7 +962,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 21,
+      "faltamDias": 20,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -1188,7 +998,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 39,
+      "faltamDias": 38,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1224,7 +1034,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 41,
+      "faltamDias": 40,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1260,7 +1070,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 53,
+      "faltamDias": 52,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1296,7 +1106,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 54,
+      "faltamDias": 53,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1332,7 +1142,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 55,
+      "faltamDias": 54,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1397,7 +1207,7 @@
       "mercado": 26,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 58,
+      "faltamDias": 57,
       "janela": "agir agora",
       "acionavel": true
     },
@@ -1462,7 +1272,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 59,
+      "faltamDias": 58,
       "janela": "agir agora",
       "acionavel": true
     },
@@ -1498,8 +1308,8 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 61,
-      "janela": "ideal",
+      "faltamDias": 60,
+      "janela": "agir agora",
       "acionavel": false
     },
     {
@@ -1534,7 +1344,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 75,
+      "faltamDias": 74,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1570,7 +1380,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 76,
+      "faltamDias": 75,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1636,7 +1446,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 77,
+      "faltamDias": 76,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1701,7 +1511,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 80,
+      "faltamDias": 79,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1737,7 +1547,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 81,
+      "faltamDias": 80,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1773,7 +1583,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 82,
+      "faltamDias": 81,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1809,7 +1619,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 83,
+      "faltamDias": 82,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1871,7 +1681,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 85,
+      "faltamDias": 84,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1933,7 +1743,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 85,
+      "faltamDias": 84,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1996,7 +1806,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 90,
+      "faltamDias": 89,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2063,7 +1873,7 @@
       "mercado": 22,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 92,
+      "faltamDias": 91,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2126,7 +1936,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 92,
+      "faltamDias": 91,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2192,7 +2002,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 92,
+      "faltamDias": 91,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2254,7 +2064,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 92,
+      "faltamDias": 91,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2319,7 +2129,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 93,
+      "faltamDias": 92,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2382,7 +2192,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 94,
+      "faltamDias": 93,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2418,7 +2228,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 96,
+      "faltamDias": 95,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2454,7 +2264,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 97,
+      "faltamDias": 96,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2519,7 +2329,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 100,
+      "faltamDias": 99,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2581,7 +2391,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 101,
+      "faltamDias": 100,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2617,7 +2427,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 103,
+      "faltamDias": 102,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2653,7 +2463,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 104,
+      "faltamDias": 103,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2716,7 +2526,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 106,
+      "faltamDias": 105,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2781,7 +2591,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 106,
+      "faltamDias": 105,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2847,7 +2657,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 106,
+      "faltamDias": 105,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2913,7 +2723,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 107,
+      "faltamDias": 106,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2979,7 +2789,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 107,
+      "faltamDias": 106,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3044,7 +2854,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 109,
+      "faltamDias": 108,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3110,7 +2920,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 110,
+      "faltamDias": 109,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3175,7 +2985,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 110,
+      "faltamDias": 109,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3238,7 +3048,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 113,
+      "faltamDias": 112,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3274,7 +3084,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 118,
+      "faltamDias": 117,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3341,7 +3151,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 121,
+      "faltamDias": 120,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3403,7 +3213,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 122,
+      "faltamDias": 121,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3470,7 +3280,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 123,
+      "faltamDias": 122,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3538,7 +3348,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 123,
+      "faltamDias": 122,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3574,7 +3384,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 125,
+      "faltamDias": 124,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3639,7 +3449,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 126,
+      "faltamDias": 125,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3704,7 +3514,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 128,
+      "faltamDias": 127,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3770,7 +3580,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 128,
+      "faltamDias": 127,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3833,7 +3643,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 128,
+      "faltamDias": 127,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3895,7 +3705,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 129,
+      "faltamDias": 128,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3931,7 +3741,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 132,
+      "faltamDias": 131,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3994,7 +3804,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 135,
+      "faltamDias": 134,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4060,7 +3870,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 135,
+      "faltamDias": 134,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4126,7 +3936,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 135,
+      "faltamDias": 134,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4191,7 +4001,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 136,
+      "faltamDias": 135,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4253,7 +4063,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 138,
+      "faltamDias": 137,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4319,7 +4129,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 142,
+      "faltamDias": 141,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4384,7 +4194,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 144,
+      "faltamDias": 143,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4449,7 +4259,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 148,
+      "faltamDias": 147,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4514,7 +4324,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 149,
+      "faltamDias": 148,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4580,7 +4390,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 150,
+      "faltamDias": 149,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4645,7 +4455,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 152,
+      "faltamDias": 151,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4681,7 +4491,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 152,
+      "faltamDias": 151,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4745,7 +4555,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 153,
+      "faltamDias": 152,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4811,7 +4621,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 153,
+      "faltamDias": 152,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4877,7 +4687,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 153,
+      "faltamDias": 152,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4913,7 +4723,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 153,
+      "faltamDias": 152,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4980,7 +4790,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 155,
+      "faltamDias": 154,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5046,7 +4856,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 156,
+      "faltamDias": 155,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5112,7 +4922,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 156,
+      "faltamDias": 155,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5148,7 +4958,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 159,
+      "faltamDias": 158,
       "janela": "ideal",
       "acionavel": false
     },
@@ -5184,7 +4994,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 160,
+      "faltamDias": 159,
       "janela": "ideal",
       "acionavel": false
     },
@@ -5246,7 +5056,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 164,
+      "faltamDias": 163,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5282,7 +5092,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 167,
+      "faltamDias": 166,
       "janela": "ideal",
       "acionavel": false
     },
@@ -5345,7 +5155,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 169,
+      "faltamDias": 168,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5412,7 +5222,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 170,
+      "faltamDias": 169,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5478,7 +5288,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 170,
+      "faltamDias": 169,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5543,7 +5353,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 170,
+      "faltamDias": 169,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5605,7 +5415,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 170,
+      "faltamDias": 169,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5667,7 +5477,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 173,
+      "faltamDias": 172,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5729,7 +5539,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 174,
+      "faltamDias": 173,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5795,7 +5605,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 184,
+      "faltamDias": 183,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -5859,7 +5669,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 184,
+      "faltamDias": 183,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -5921,7 +5731,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 184,
+      "faltamDias": 183,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -5988,7 +5798,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 191,
+      "faltamDias": 190,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6050,7 +5860,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 197,
+      "faltamDias": 196,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6116,7 +5926,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 199,
+      "faltamDias": 198,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6182,7 +5992,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 201,
+      "faltamDias": 200,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6247,7 +6057,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 205,
+      "faltamDias": 204,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6313,7 +6123,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 226,
+      "faltamDias": 225,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6378,7 +6188,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 247,
+      "faltamDias": 246,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6443,7 +6253,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 247,
+      "faltamDias": 246,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6505,7 +6315,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 247,
+      "faltamDias": 246,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6568,7 +6378,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 249,
+      "faltamDias": 248,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6633,7 +6443,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 249,
+      "faltamDias": 248,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6699,7 +6509,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 253,
+      "faltamDias": 252,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6762,7 +6572,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 6,
-      "faltamDias": 254,
+      "faltamDias": 253,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6827,7 +6637,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 254,
+      "faltamDias": 253,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6893,7 +6703,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 261,
+      "faltamDias": 260,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6958,7 +6768,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 10,
-      "faltamDias": 278,
+      "faltamDias": 277,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7023,7 +6833,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 296,
+      "faltamDias": 295,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7088,7 +6898,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 297,
+      "faltamDias": 296,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7153,7 +6963,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 297,
+      "faltamDias": 296,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7189,7 +6999,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 321,
+      "faltamDias": 320,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7254,7 +7064,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 324,
+      "faltamDias": 323,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7319,7 +7129,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 324,
+      "faltamDias": 323,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7384,7 +7194,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 325,
+      "faltamDias": 324,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7448,7 +7258,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 331,
+      "faltamDias": 330,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7484,7 +7294,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 347,
+      "faltamDias": 346,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7520,7 +7330,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 349,
+      "faltamDias": 348,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7556,7 +7366,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 354,
+      "faltamDias": 353,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7592,7 +7402,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 356,
+      "faltamDias": 355,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7628,7 +7438,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 382,
+      "faltamDias": 381,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7664,7 +7474,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 384,
+      "faltamDias": 383,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7729,7 +7539,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 471,
+      "faltamDias": 470,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7796,7 +7606,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 489,
+      "faltamDias": 488,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7860,7 +7670,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 489,
+      "faltamDias": 488,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7923,7 +7733,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 492,
+      "faltamDias": 491,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7988,7 +7798,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 9,
-      "faltamDias": 517,
+      "faltamDias": 516,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8051,7 +7861,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 611,
+      "faltamDias": 610,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8116,7 +7926,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 632,
+      "faltamDias": 631,
       "janela": "planejamento",
       "acionavel": true
     }
