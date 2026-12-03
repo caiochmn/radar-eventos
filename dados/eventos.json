@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-02T10:20:55.131Z",
-  "totalEventos": 135,
+  "atualizadoEm": "2026-12-03T14:41:32.051Z",
+  "totalEventos": 144,
   "fontes": [
     {
       "id": "distrito-anhembi",
       "fonte": "Distrito Anhembi",
       "eventos": 7,
-      "ms": 4848,
+      "ms": 5032,
       "erro": "Nenhum evento lido (site bloqueou a coleta ou mudou de layout)",
       "reaproveitados": 7,
       "desatualizadaDesde": "2026-11-24T20:05:19.976Z"
@@ -15,101 +15,39 @@
       "id": "eventseye",
       "fonte": "EventsEye (feiras no Brasil)",
       "eventos": 88,
-      "ms": 19642,
+      "ms": 20710,
       "erro": null
     },
     {
       "id": "expo-center-norte",
       "fonte": "Expo Center Norte",
-      "eventos": 3,
-      "ms": 637,
+      "eventos": 14,
+      "ms": 1353,
       "erro": null
     },
     {
       "id": "pro-magno",
       "fonte": "Pro Magno Centro de Eventos",
       "eventos": 47,
-      "ms": 1938,
+      "ms": 2620,
       "erro": null
     },
     {
       "id": "sao-paulo-expo",
       "fonte": "São Paulo Expo",
       "eventos": 6,
-      "ms": 1550,
+      "ms": 1364,
       "erro": null
     },
     {
       "id": "transamerica-expo",
       "fonte": "Transamerica Expo Center",
       "eventos": 2,
-      "ms": 1208,
+      "ms": 1509,
       "erro": null
     }
   ],
   "eventos": [
-    {
-      "id": "distrito-anhembi:apasconecta|2026-12-01",
-      "nome": "APAS CONECTA 2026",
-      "descricao": "Um dia para trocar experiências, ampliar networking, conhecer novas tendências e criar oportunidades que impulsionam o futuro do setor.",
-      "dataInicio": "2026-12-01",
-      "dataFim": "2026-12-01",
-      "textoData": "01 dez",
-      "espaco": "Distrito Anhembi",
-      "link": "https://distritoanhembi.com.br/events/apas-conecta-2026/",
-      "local": {
-        "nome": "Distrito Anhembi",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "fonte": {
-        "id": "distrito-anhembi",
-        "nome": "Distrito Anhembi",
-        "url": "https://distritoanhembi.com.br/agenda/",
-        "agregador": false
-      },
-      "fonteDominio": "distritoanhembi.com.br",
-      "score": 10,
-      "faixa": "baixo",
-      "confianca": "alta",
-      "tipo": "Evento",
-      "sinais": [],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 0,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 0,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 10,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 0,
-          "teto": 8
-        }
-      ],
-      "porte": 0,
-      "alcance": 0,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 1,
-      "faltamDias": -1,
-      "janela": "passou",
-      "acionavel": false
-    },
     {
       "id": "sao-paulo-expo:ccxp|2026-12-03",
       "nome": "CCXP",
@@ -170,7 +108,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 1,
+      "faltamDias": 0,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -232,7 +170,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 3,
+      "faltamDias": 2,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -296,7 +234,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 3,
+      "faltamDias": 2,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -360,7 +298,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 3,
+      "faltamDias": 2,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -422,7 +360,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 4,
+      "faltamDias": 3,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -487,8 +425,8 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 8,
-      "janela": "em cima da hora",
+      "faltamDias": 7,
+      "janela": "esta semana",
       "acionavel": false
     },
     {
@@ -549,8 +487,8 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 8,
-      "janela": "em cima da hora",
+      "faltamDias": 7,
+      "janela": "esta semana",
       "acionavel": false
     },
     {
@@ -611,7 +549,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 10,
+      "faltamDias": 9,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -675,7 +613,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 10,
+      "faltamDias": 9,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -737,7 +675,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 11,
+      "faltamDias": 10,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -799,7 +737,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 17,
+      "faltamDias": 16,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -835,7 +773,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 17,
+      "faltamDias": 16,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -897,7 +835,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 18,
+      "faltamDias": 17,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -933,7 +871,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 36,
+      "faltamDias": 35,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -969,7 +907,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 38,
+      "faltamDias": 37,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1005,7 +943,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 50,
+      "faltamDias": 49,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1041,7 +979,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 51,
+      "faltamDias": 50,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1077,7 +1015,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 52,
+      "faltamDias": 51,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1142,7 +1080,7 @@
       "mercado": 26,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 55,
+      "faltamDias": 54,
       "janela": "agir agora",
       "acionavel": true
     },
@@ -1207,7 +1145,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 56,
+      "faltamDias": 55,
       "janela": "agir agora",
       "acionavel": true
     },
@@ -1243,7 +1181,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 58,
+      "faltamDias": 57,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1279,7 +1217,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 72,
+      "faltamDias": 71,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1315,7 +1253,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 73,
+      "faltamDias": 72,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1381,7 +1319,72 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 74,
+      "faltamDias": 73,
+      "janela": "ideal",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:abcasafairfevereiro|2027-02-14",
+      "nome": "ABCASA FAIR FEVEREIRO 2027",
+      "descricao": "A ABCasa Fair é a maior feira B2B de Casa e Decoração da América Latina. Voltada exclusivamente para lojistas e profissionais do setor, o evento reúne em um só lugar os grandes fornecedores de Decoração, Papelaria, Presentes Criativos, Utilidades Domésticas, Festas, Flores Permanentes e Têxtil para Casa.",
+      "dataInicio": "2027-02-14",
+      "dataFim": "2027-02-17",
+      "textoData": "14 a 17 fevereiro",
+      "espaco": "Pavilhão",
+      "link": "https://www.expocenternorte.com.br/eventos/abcasa-fair-fevereiro-2027",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 79,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Maior do segmento",
+        "América Latina"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 24,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 24,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 73,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1446,7 +1449,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 77,
+      "faltamDias": 76,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1482,7 +1485,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 78,
+      "faltamDias": 77,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1518,7 +1521,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 79,
+      "faltamDias": 78,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1554,7 +1557,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 80,
+      "faltamDias": 79,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1616,7 +1619,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 82,
+      "faltamDias": 81,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1678,7 +1681,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 82,
+      "faltamDias": 81,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1741,7 +1744,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 87,
+      "faltamDias": 86,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1808,7 +1811,7 @@
       "mercado": 22,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 89,
+      "faltamDias": 88,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1871,7 +1874,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 89,
+      "faltamDias": 88,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1937,7 +1940,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 89,
+      "faltamDias": 88,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1999,7 +2002,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 89,
+      "faltamDias": 88,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2064,7 +2067,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 90,
+      "faltamDias": 89,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2127,7 +2130,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 91,
+      "faltamDias": 90,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2163,7 +2166,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 93,
+      "faltamDias": 92,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2199,7 +2202,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 94,
+      "faltamDias": 93,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2264,7 +2267,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 97,
+      "faltamDias": 96,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2326,7 +2329,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 98,
+      "faltamDias": 97,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2362,7 +2365,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 100,
+      "faltamDias": 99,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2398,7 +2401,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 101,
+      "faltamDias": 100,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2461,7 +2464,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 103,
+      "faltamDias": 102,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2526,7 +2529,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 103,
+      "faltamDias": 102,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2592,7 +2595,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 103,
+      "faltamDias": 102,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2658,7 +2661,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 104,
+      "faltamDias": 103,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2724,7 +2727,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 104,
+      "faltamDias": 103,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2789,7 +2792,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 106,
+      "faltamDias": 105,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2855,7 +2858,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 107,
+      "faltamDias": 106,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2920,7 +2923,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 107,
+      "faltamDias": 106,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2983,7 +2986,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 110,
+      "faltamDias": 109,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3019,7 +3022,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 115,
+      "faltamDias": 114,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3086,7 +3089,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 118,
+      "faltamDias": 117,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3148,7 +3151,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 119,
+      "faltamDias": 118,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3215,7 +3218,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 120,
+      "faltamDias": 119,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3283,7 +3286,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 120,
+      "faltamDias": 119,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3319,7 +3322,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 122,
+      "faltamDias": 121,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3384,7 +3387,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 123,
+      "faltamDias": 122,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3449,7 +3452,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 125,
+      "faltamDias": 124,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3515,7 +3518,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 125,
+      "faltamDias": 124,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3578,6 +3581,71 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
+      "faltamDias": 124,
+      "janela": "ideal",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:expooptica|2027-04-07",
+      "nome": "Expo Óptica 2027",
+      "descricao": "A Expo Óptica é o maior evento do setor óptico da América Latina. Promovida pela Abióptica desde 2003, em São Paulo, reúne grandes marcas e profissionais do mercado, conectando negócios, inovação, tecnologia e tendências.",
+      "dataInicio": "2027-04-07",
+      "dataFim": "2027-04-10",
+      "textoData": "07 a 10 abril",
+      "espaco": "Pavilhão",
+      "link": "https://www.expocenternorte.com.br/eventos/expo-optica-2027",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 79,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Maior do segmento",
+        "América Latina"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 24,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 24,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
       "faltamDias": 125,
       "janela": "ideal",
       "acionavel": true
@@ -3640,7 +3708,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 126,
+      "faltamDias": 125,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3676,7 +3744,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 129,
+      "faltamDias": 128,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3739,7 +3807,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 132,
+      "faltamDias": 131,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3805,44 +3873,43 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 132,
+      "faltamDias": 131,
       "janela": "ideal",
       "acionavel": true
     },
     {
-      "id": "eventseye:wtmlatinamerica|2027-04-13",
-      "nome": "WTM LATIN AMERICA",
-      "descricao": "The leading global event for the Latin American travel industry. By visiting WTM Latin America you will have the opportunity to meet, network and conduct business with exhibitors from across the globe all under one roof",
+      "id": "expo-center-norte:wtmlatinamerica|2027-04-13",
+      "nome": "WTM Latin America",
+      "descricao": "A WTM Latin America é a plataforma mais dinâmica de viagens e turismo da América Latina. Reúne em São Paulo mais de 31 mil profissionais do setor, entre compradores e fornecedores qualificados, e mais de 935 marcas expositoras. É o lugar onde pessoas se encontram, conexões viram negócios e novas ideias ganham forma, com troca de conhecimento e as principais tendências e inovações que constroem o f",
       "dataInicio": "2027-04-13",
       "dataFim": "2027-04-15",
-      "textoData": "04/13/2027 3 days",
-      "espaco": "Expo Center Norte",
-      "link": "https://www.eventseye.com/fairs/f-wtm-latin-america-30508-1.html",
+      "textoData": "13 a 15 abril",
+      "espaco": "Pavilhão",
+      "link": "https://www.expocenternorte.com.br/eventos/wtm-latin-america",
       "local": {
         "nome": "Expo Center Norte",
         "cidade": "São Paulo",
         "uf": "SP"
       },
-      "periodicidade": "once a year",
       "fonte": {
-        "id": "eventseye",
-        "nome": "EventsEye (feiras no Brasil)",
-        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
-        "agregador": true
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
       },
-      "fonteDominio": "eventseye.com",
-      "score": 40,
-      "faixa": "medio",
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 78,
+      "faixa": "alto",
       "confianca": "alta",
       "tipo": "Evento",
       "sinais": [
-        "América Latina",
-        "Internacional"
+        "mais de 31 mil profissionais",
+        "América Latina"
       ],
       "componentes": [
         {
           "rotulo": "Porte",
-          "valor": 0,
+          "valor": 38,
           "teto": 45
         },
         {
@@ -3866,12 +3933,12 @@
           "teto": 8
         }
       ],
-      "porte": 0,
+      "porte": 38,
       "alcance": 25,
       "mercado": 0,
-      "publicoEstimado": null,
+      "publicoEstimado": 31000,
       "diasDeEvento": 3,
-      "faltamDias": 132,
+      "faltamDias": 131,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3936,7 +4003,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 133,
+      "faltamDias": 132,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3998,7 +4065,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 135,
+      "faltamDias": 134,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4064,7 +4131,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 139,
+      "faltamDias": 138,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4129,6 +4196,71 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
+      "faltamDias": 140,
+      "janela": "ideal",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:arnoldsouthamerica|2027-04-23",
+      "nome": "Arnold South America",
+      "descricao": "\"O maior evento multiesportivo, de nutrição, saúde, bem-estar, fitness, educação e negócios da América Latina. Com 5 feiras de Nutrição Esportiva, Health, Natural Pet Health, Fitness e Fisio & Recovery, além do Arnold Conference e Meeting, o evento promove conexões estratégicas, atualização profissional, lançamentos, tendências e novas oportunidades de negócios. \"",
+      "dataInicio": "2027-04-23",
+      "dataFim": "2027-04-25",
+      "textoData": "23 a 25 abril",
+      "espaco": "Pavilhão e Centro de Convenções",
+      "link": "https://www.expocenternorte.com.br/eventos/arnold-south-america",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 84,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Congresso",
+      "sinais": [
+        "Maior do segmento",
+        "América Latina"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 30,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 24,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 30,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 3,
       "faltamDias": 141,
       "janela": "ideal",
       "acionavel": true
@@ -4194,7 +4326,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 145,
+      "faltamDias": 144,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4259,7 +4391,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 146,
+      "faltamDias": 145,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4325,7 +4457,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 147,
+      "faltamDias": 146,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4390,7 +4522,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 149,
+      "faltamDias": 148,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4426,7 +4558,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 149,
+      "faltamDias": 148,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4490,7 +4622,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 150,
+      "faltamDias": 149,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4556,7 +4688,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 150,
+      "faltamDias": 149,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4622,7 +4754,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 150,
+      "faltamDias": 149,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4658,7 +4790,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 150,
+      "faltamDias": 149,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4725,7 +4857,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 152,
+      "faltamDias": 151,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4791,7 +4923,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 153,
+      "faltamDias": 152,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4857,7 +4989,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 153,
+      "faltamDias": 152,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4893,7 +5025,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 156,
+      "faltamDias": 155,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4929,7 +5061,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 157,
+      "faltamDias": 156,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4991,7 +5123,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 161,
+      "faltamDias": 160,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5027,7 +5159,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 164,
+      "faltamDias": 163,
       "janela": "ideal",
       "acionavel": false
     },
@@ -5090,7 +5222,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 166,
+      "faltamDias": 165,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5157,7 +5289,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 167,
+      "faltamDias": 166,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5223,7 +5355,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 167,
+      "faltamDias": 166,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5288,7 +5420,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 167,
+      "faltamDias": 166,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5350,7 +5482,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 167,
+      "faltamDias": 166,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5412,7 +5544,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 170,
+      "faltamDias": 169,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5474,7 +5606,69 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 171,
+      "faltamDias": 170,
+      "janela": "ideal",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:celebrashow|2027-05-30",
+      "nome": "CELEBRA SHOW 2027",
+      "descricao": "A Celebra Show é uma feira de negócios B2B (Business-to-Business), ou seja, voltada ao comércio entre empresas, e deste modo, entre o público apto a visitar o evento é composto apenas por lojistas com CNPJ ativo e profissionais do setor que possam comprovar atuação. Você irá encontrar expositores do segmento de celebrações, como: Festas, Eventos sociais, Festas sazonais (Natal, Halloween, Páscoa,",
+      "dataInicio": "2027-05-30",
+      "dataFim": "2027-05-30",
+      "textoData": "30/05/2027 a 02/06/2027",
+      "espaco": "Pavilhão",
+      "link": "https://www.expocenternorte.com.br/eventos/celebra-show-2027",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 22,
+      "faixa": "baixo",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 0,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 0,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 0,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 1,
+      "faltamDias": 178,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5540,8 +5734,8 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 181,
-      "janela": "planejamento",
+      "faltamDias": 180,
+      "janela": "ideal",
       "acionavel": true
     },
     {
@@ -5604,8 +5798,8 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 181,
-      "janela": "planejamento",
+      "faltamDias": 180,
+      "janela": "ideal",
       "acionavel": true
     },
     {
@@ -5666,8 +5860,8 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 181,
-      "janela": "planejamento",
+      "faltamDias": 180,
+      "janela": "ideal",
       "acionavel": true
     },
     {
@@ -5733,6 +5927,72 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
+      "faltamDias": 187,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:cooptechcredito|2027-06-09",
+      "nome": "Cooptech Crédito 2027",
+      "descricao": "O Cooptech Crédito é o maior congresso independente do cooperativismo financeiro. Reúne profissionais e lideranças de cooperativas de crédito de todo o Brasil em dois dias de conteúdo, com plenária e três palcos paralelos, casos práticos e especialistas do mercado, para debater estratégia, gestão e tecnologia no setor.",
+      "dataInicio": "2027-06-09",
+      "dataFim": "2027-06-10",
+      "textoData": "09 a 10 junho",
+      "espaco": "Centro de Convenções",
+      "link": "https://www.expocenternorte.com.br/eventos/cooptech-credito-2027",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 84,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Congresso",
+      "sinais": [
+        "Maior do segmento",
+        "Nacional",
+        "Brasil"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 30,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 24,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 30,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 2,
       "faltamDias": 188,
       "janela": "planejamento",
       "acionavel": true
@@ -5795,7 +6055,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 194,
+      "faltamDias": 193,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -5861,7 +6121,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 196,
+      "faltamDias": 195,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -5927,7 +6187,131 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 198,
+      "faltamDias": 197,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:circuitodoutorie|2027-06-18",
+      "nome": "Circuito Doutor-IE 2027",
+      "descricao": "O Circuito Doutor-IE é um evento técnico automotivo voltado a reparadores, gestores e demais profissionais do setor. Seu objetivo é contribuir para o desenvolvimento do setor, elevando o nível técnico dos reparadores e profissionalizando a gestão das oficinas.",
+      "dataInicio": "2027-06-18",
+      "dataFim": "2027-06-20",
+      "textoData": "18 a 20 junho",
+      "espaco": "Centro de Convenções",
+      "link": "https://www.expocenternorte.com.br/eventos/circuito-doutor-ie-2027",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 21,
+      "faixa": "baixo",
+      "confianca": "alta",
+      "tipo": "Evento",
+      "sinais": [],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 6,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 0,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 10,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 6,
+      "alcance": 0,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 3,
+      "faltamDias": 197,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:smartcitybusinesscongress|2027-06-22",
+      "nome": "Smart City Business Congress 2027",
+      "descricao": "O encontro que conecta lideranças, soluções e oportunidades para transformar desafios urbanos em resultados concretos.",
+      "dataInicio": "2027-06-22",
+      "dataFim": "2027-06-23",
+      "textoData": "22 a 23 junho",
+      "espaco": "Pavilhão",
+      "link": "https://www.expocenternorte.com.br/eventos/smart-city-business-congress-2027",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 15,
+      "faixa": "baixo",
+      "confianca": "alta",
+      "tipo": "Evento",
+      "sinais": [],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 0,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 10,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 0,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 2,
+      "faltamDias": 201,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -5992,7 +6376,139 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
+      "faltamDias": 201,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:ifatbrasil|2027-06-23",
+      "nome": "IFAT Brasil",
+      "descricao": "A IFAT Brasil 2027 – Feira Internacional de Tecnologias Ambientais conecta empresas, especialistas e profissionais para impulsionar o mercado de tecnologias ambientais no Brasil e na América Latina. Organizada pela Messe Muenchen do Brasil, a feira apresenta soluções para água e esgoto, drenagem, gestão de resíduos, biogás e geração de energia a partir de resíduos (waste-to-energy), além de promov",
+      "dataInicio": "2027-06-23",
+      "dataFim": "2027-06-25",
+      "textoData": "23 a 25 junho",
+      "espaco": "Pavilhão & Centro de Convenções",
+      "link": "https://www.expocenternorte.com.br/eventos/ifat-brasil",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 58,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "América Latina",
+        "Internacional",
+        "Brasil"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 6,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 6,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 3,
       "faltamDias": 202,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:abfexpofrachising|2027-06-30",
+      "nome": "ABF Expo Frachising",
+      "descricao": "A ABF Expo é a maior feira de franquias do Brasil e uma das mais relevantes do mundo, reunindo marcas de diversos segmentos, investidores, empreendedores e profissionais do mercado. O evento conecta oportunidades de negócios, promove networking, apresenta tendências e impulsiona o crescimento e a expansão do franchising, sendo uma plataforma estratégica para geração de negócios e desenvolvimento d",
+      "dataInicio": "2027-06-30",
+      "dataFim": "2027-06-30",
+      "textoData": "30/06/2027 a 03/07/2027",
+      "espaco": "Pavilhão",
+      "link": "https://www.expocenternorte.com.br/eventos/abf-expo-frachising",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 82,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Maior do segmento",
+        "Brasil",
+        "Rede de franquias"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 24,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 14,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 22,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 0,
+          "teto": 8
+        }
+      ],
+      "porte": 24,
+      "alcance": 14,
+      "mercado": 22,
+      "publicoEstimado": null,
+      "diasDeEvento": 1,
+      "faltamDias": 209,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6058,7 +6574,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 223,
+      "faltamDias": 222,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6123,7 +6639,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 244,
+      "faltamDias": 243,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6188,7 +6704,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 244,
+      "faltamDias": 243,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6250,7 +6766,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 244,
+      "faltamDias": 243,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6313,7 +6829,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 246,
+      "faltamDias": 245,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6378,7 +6894,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 246,
+      "faltamDias": 245,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6444,7 +6960,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 250,
+      "faltamDias": 249,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6507,7 +7023,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 6,
-      "faltamDias": 251,
+      "faltamDias": 250,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6569,6 +7085,71 @@
       ],
       "porte": 0,
       "alcance": 24,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 250,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "expo-center-norte:abcasafairagosto|2027-08-11",
+      "nome": "ABCASA FAIR AGOSTO 2027",
+      "descricao": "A ABCasa Fair é a maior feira B2B de Casa e Decoração da América Latina. Voltada exclusivamente para lojistas e profissionais do setor, o evento reúne em um só lugar os grandes fornecedores de Decoração, Papelaria, Presentes Criativos, Utilidades Domésticas, Festas, Flores Permanentes e Têxtil para Casa.",
+      "dataInicio": "2027-08-11",
+      "dataFim": "2027-08-14",
+      "textoData": "11 a 14 agosto",
+      "espaco": "Pavilhão",
+      "link": "https://www.expocenternorte.com.br/eventos/abcasa-fair-agosto-2027",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "fonte": {
+        "id": "expo-center-norte",
+        "nome": "Expo Center Norte",
+        "url": "https://www.expocenternorte.com.br/eventos",
+        "agregador": false
+      },
+      "fonteDominio": "expocenternorte.com.br",
+      "score": 79,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Maior do segmento",
+        "América Latina"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 24,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 24,
+      "alcance": 25,
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
@@ -6638,7 +7219,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 258,
+      "faltamDias": 257,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6703,7 +7284,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 10,
-      "faltamDias": 275,
+      "faltamDias": 274,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6768,7 +7349,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 293,
+      "faltamDias": 292,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6833,7 +7414,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 294,
+      "faltamDias": 293,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6898,7 +7479,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 294,
+      "faltamDias": 293,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6934,7 +7515,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 318,
+      "faltamDias": 317,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -6999,7 +7580,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 321,
+      "faltamDias": 320,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7064,7 +7645,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 321,
+      "faltamDias": 320,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7129,7 +7710,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 322,
+      "faltamDias": 321,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7193,7 +7774,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 328,
+      "faltamDias": 327,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7229,7 +7810,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 344,
+      "faltamDias": 343,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7265,7 +7846,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 346,
+      "faltamDias": 345,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7301,7 +7882,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 351,
+      "faltamDias": 350,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7337,7 +7918,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 353,
+      "faltamDias": 352,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7373,7 +7954,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 379,
+      "faltamDias": 378,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7409,7 +7990,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 381,
+      "faltamDias": 380,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7474,7 +8055,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 468,
+      "faltamDias": 467,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7541,7 +8122,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 486,
+      "faltamDias": 485,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7605,7 +8186,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 486,
+      "faltamDias": 485,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7668,7 +8249,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 489,
+      "faltamDias": 488,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7733,7 +8314,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 9,
-      "faltamDias": 514,
+      "faltamDias": 513,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7796,7 +8377,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 608,
+      "faltamDias": 607,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7861,7 +8442,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 629,
+      "faltamDias": 628,
       "janela": "planejamento",
       "acionavel": true
     }
