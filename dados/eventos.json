@@ -1,117 +1,53 @@
 {
-  "atualizadoEm": "2026-12-03T14:41:32.051Z",
-  "totalEventos": 144,
+  "atualizadoEm": "2026-12-04T13:11:11.304Z",
+  "totalEventos": 153,
   "fontes": [
     {
       "id": "distrito-anhembi",
       "fonte": "Distrito Anhembi",
-      "eventos": 7,
-      "ms": 5032,
+      "eventos": 6,
+      "ms": 4941,
       "erro": "Nenhum evento lido (site bloqueou a coleta ou mudou de layout)",
-      "reaproveitados": 7,
+      "reaproveitados": 6,
       "desatualizadaDesde": "2026-11-24T20:05:19.976Z"
     },
     {
       "id": "eventseye",
       "fonte": "EventsEye (feiras no Brasil)",
-      "eventos": 88,
-      "ms": 20710,
+      "eventos": 89,
+      "ms": 21296,
       "erro": null
     },
     {
       "id": "expo-center-norte",
       "fonte": "Expo Center Norte",
       "eventos": 14,
-      "ms": 1353,
+      "ms": 969,
       "erro": null
     },
     {
       "id": "pro-magno",
       "fonte": "Pro Magno Centro de Eventos",
       "eventos": 47,
-      "ms": 2620,
+      "ms": 2885,
       "erro": null
     },
     {
       "id": "sao-paulo-expo",
       "fonte": "São Paulo Expo",
-      "eventos": 6,
-      "ms": 1364,
+      "eventos": 5,
+      "ms": 1838,
       "erro": null
     },
     {
       "id": "transamerica-expo",
       "fonte": "Transamerica Expo Center",
       "eventos": 2,
-      "ms": 1509,
+      "ms": 1618,
       "erro": null
     }
   ],
   "eventos": [
-    {
-      "id": "sao-paulo-expo:ccxp|2026-12-03",
-      "nome": "CCXP",
-      "descricao": "A CCXP – Comic Con Experience é o maior festival de cultura pop do mundo, reunindo fãs de cinema, séries, quadrinhos, games e streaming em uma experiência imersiva. O evento traz painéis com grandes nomes da indústria, lançamentos exclusivos, ativações de marcas e uma programação intensa que celebra o entretenimento em todas as suas formas.",
-      "dataInicio": "2026-12-03",
-      "dataFim": "2026-12-06",
-      "textoData": "03 - 06 dez",
-      "espaco": "Pavilhões",
-      "link": "https://ccxp.com.br/?occurrence=2026-12-03",
-      "local": {
-        "nome": "São Paulo Expo",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "fonte": {
-        "id": "sao-paulo-expo",
-        "nome": "São Paulo Expo",
-        "url": "https://www.saopauloexpo.com.br/pt/agenda-de-eventos/",
-        "agregador": false
-      },
-      "fonteDominio": "saopauloexpo.com.br",
-      "score": 34,
-      "faixa": "baixo",
-      "confianca": "alta",
-      "tipo": "Evento",
-      "sinais": [
-        "Site próprio"
-      ],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 16,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 0,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 10,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 8,
-          "teto": 8
-        }
-      ],
-      "porte": 16,
-      "alcance": 0,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 4,
-      "faltamDias": 0,
-      "janela": "esta semana",
-      "acionavel": false
-    },
     {
       "id": "distrito-anhembi:4maratonaultraskate6horas|2026-12-05",
       "nome": "4ª MARATONA / ULTRASKATE 6 HORAS",
@@ -170,13 +106,13 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 2,
+      "faltamDias": 1,
       "janela": "esta semana",
       "acionavel": false
     },
     {
       "id": "expo-center-norte:marketplacetradeshow|2026-12-05",
-      "nome": "Marketplace Trade Show 2026",
+      "nome": "Marketplace Trade Show",
       "descricao": "O Marketplace Trade Show é a 1ª Feira de Comércio Digital, Inovação e Negócios Brasil–China. O evento reúne importadores, distribuidores chineses, marcas, fornecedores, sellers, afiliados, dropshippers e empreendedores em um ambiente voltado à geração de negócios, networking e compartilhamento de conhecimento. Durante dois dias, os visitantes terão acesso à exposição de produtos, palestras, oportu",
       "dataInicio": "2026-12-05",
       "dataFim": "2026-12-06",
@@ -234,7 +170,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 2,
+      "faltamDias": 1,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -298,7 +234,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 2,
+      "faltamDias": 1,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -360,7 +296,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 3,
+      "faltamDias": 2,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -425,7 +361,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 7,
+      "faltamDias": 6,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -487,7 +423,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 7,
+      "faltamDias": 6,
       "janela": "esta semana",
       "acionavel": false
     },
@@ -549,7 +485,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 9,
+      "faltamDias": 8,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -613,7 +549,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 9,
+      "faltamDias": 8,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -675,7 +611,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 10,
+      "faltamDias": 9,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -737,7 +673,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 16,
+      "faltamDias": 15,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -773,7 +709,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 16,
+      "faltamDias": 15,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -835,7 +771,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 17,
+      "faltamDias": 16,
       "janela": "em cima da hora",
       "acionavel": false
     },
@@ -871,7 +807,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 35,
+      "faltamDias": 34,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -907,7 +843,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 37,
+      "faltamDias": 36,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -943,7 +879,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 49,
+      "faltamDias": 48,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -979,7 +915,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 50,
+      "faltamDias": 49,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1015,7 +951,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 51,
+      "faltamDias": 50,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1080,7 +1016,7 @@
       "mercado": 26,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 54,
+      "faltamDias": 53,
       "janela": "agir agora",
       "acionavel": true
     },
@@ -1145,7 +1081,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 55,
+      "faltamDias": 54,
       "janela": "agir agora",
       "acionavel": true
     },
@@ -1181,7 +1117,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 57,
+      "faltamDias": 56,
       "janela": "agir agora",
       "acionavel": false
     },
@@ -1217,7 +1153,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 71,
+      "faltamDias": 70,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1253,7 +1189,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 72,
+      "faltamDias": 71,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1319,13 +1255,13 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 73,
+      "faltamDias": 72,
       "janela": "ideal",
       "acionavel": true
     },
     {
       "id": "expo-center-norte:abcasafairfevereiro|2027-02-14",
-      "nome": "ABCASA FAIR FEVEREIRO 2027",
+      "nome": "ABCASA FAIR FEVEREIRO",
       "descricao": "A ABCasa Fair é a maior feira B2B de Casa e Decoração da América Latina. Voltada exclusivamente para lojistas e profissionais do setor, o evento reúne em um só lugar os grandes fornecedores de Decoração, Papelaria, Presentes Criativos, Utilidades Domésticas, Festas, Flores Permanentes e Têxtil para Casa.",
       "dataInicio": "2027-02-14",
       "dataFim": "2027-02-17",
@@ -1384,7 +1320,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 73,
+      "faltamDias": 72,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1449,7 +1385,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 76,
+      "faltamDias": 75,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1485,7 +1421,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 77,
+      "faltamDias": 76,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1521,7 +1457,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 78,
+      "faltamDias": 77,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1557,7 +1493,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 79,
+      "faltamDias": 78,
       "janela": "ideal",
       "acionavel": false
     },
@@ -1619,7 +1555,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 81,
+      "faltamDias": 80,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1681,7 +1617,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 81,
+      "faltamDias": 80,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1744,7 +1680,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 86,
+      "faltamDias": 85,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1811,7 +1747,7 @@
       "mercado": 22,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 88,
+      "faltamDias": 87,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1874,7 +1810,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 88,
+      "faltamDias": 87,
       "janela": "ideal",
       "acionavel": true
     },
@@ -1940,7 +1876,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 88,
+      "faltamDias": 87,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2002,7 +1938,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 88,
+      "faltamDias": 87,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2067,7 +2003,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 89,
+      "faltamDias": 88,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2130,7 +2066,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 90,
+      "faltamDias": 89,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2166,7 +2102,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 92,
+      "faltamDias": 91,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2202,7 +2138,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 93,
+      "faltamDias": 92,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2267,7 +2203,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 96,
+      "faltamDias": 95,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2329,7 +2265,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 97,
+      "faltamDias": 96,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2365,7 +2301,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 99,
+      "faltamDias": 98,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2401,7 +2337,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 100,
+      "faltamDias": 99,
       "janela": "ideal",
       "acionavel": false
     },
@@ -2464,7 +2400,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 102,
+      "faltamDias": 101,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2529,7 +2465,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 102,
+      "faltamDias": 101,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2595,7 +2531,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 102,
+      "faltamDias": 101,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2661,7 +2597,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 103,
+      "faltamDias": 102,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2727,7 +2663,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 103,
+      "faltamDias": 102,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2792,7 +2728,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 105,
+      "faltamDias": 104,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2858,7 +2794,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 106,
+      "faltamDias": 105,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2923,7 +2859,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 106,
+      "faltamDias": 105,
       "janela": "ideal",
       "acionavel": true
     },
@@ -2986,7 +2922,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 109,
+      "faltamDias": 108,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3022,7 +2958,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 114,
+      "faltamDias": 113,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3089,7 +3025,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 117,
+      "faltamDias": 116,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3151,7 +3087,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 118,
+      "faltamDias": 117,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3218,7 +3154,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 119,
+      "faltamDias": 118,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3286,7 +3222,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 119,
+      "faltamDias": 118,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3322,7 +3258,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 121,
+      "faltamDias": 120,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3387,7 +3323,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 122,
+      "faltamDias": 121,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3452,7 +3388,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 124,
+      "faltamDias": 123,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3518,7 +3454,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 124,
+      "faltamDias": 123,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3581,13 +3517,13 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 124,
+      "faltamDias": 123,
       "janela": "ideal",
       "acionavel": true
     },
     {
       "id": "expo-center-norte:expooptica|2027-04-07",
-      "nome": "Expo Óptica 2027",
+      "nome": "Expo Óptica",
       "descricao": "A Expo Óptica é o maior evento do setor óptico da América Latina. Promovida pela Abióptica desde 2003, em São Paulo, reúne grandes marcas e profissionais do mercado, conectando negócios, inovação, tecnologia e tendências.",
       "dataInicio": "2027-04-07",
       "dataFim": "2027-04-10",
@@ -3646,7 +3582,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 125,
+      "faltamDias": 124,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3708,7 +3644,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 125,
+      "faltamDias": 124,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3744,7 +3680,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 128,
+      "faltamDias": 127,
       "janela": "ideal",
       "acionavel": false
     },
@@ -3807,7 +3743,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 131,
+      "faltamDias": 130,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3873,7 +3809,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 131,
+      "faltamDias": 130,
       "janela": "ideal",
       "acionavel": true
     },
@@ -3938,7 +3874,7 @@
       "mercado": 0,
       "publicoEstimado": 31000,
       "diasDeEvento": 3,
-      "faltamDias": 131,
+      "faltamDias": 130,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4003,7 +3939,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 132,
+      "faltamDias": 131,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4065,7 +4001,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 134,
+      "faltamDias": 133,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4131,7 +4067,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 138,
+      "faltamDias": 137,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4196,7 +4132,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 140,
+      "faltamDias": 139,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4261,7 +4197,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 141,
+      "faltamDias": 140,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4326,7 +4262,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 144,
+      "faltamDias": 143,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4391,7 +4327,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 145,
+      "faltamDias": 144,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4457,7 +4393,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 146,
+      "faltamDias": 145,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4522,7 +4458,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 148,
+      "faltamDias": 147,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4558,7 +4494,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 148,
+      "faltamDias": 147,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4622,7 +4558,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 149,
+      "faltamDias": 148,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4688,7 +4624,73 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 149,
+      "faltamDias": 148,
+      "janela": "ideal",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:bfshowbrazilianfootwearshow|2027-05-01",
+      "nome": "BFSHOW - BRAZILIAN FOOTWEAR SHOW",
+      "descricao": "The Brazilian Footwear Show is the ideal commercial platform of Brazilian shoes. With two annual editions, the show presents the Fall/Winter and Spring/Summer collections of hundreds of women’s, men’s, children’s and sports' brands",
+      "dataInicio": "2027-05-01",
+      "dataFim": "2027-05-01",
+      "textoData": "May 2027 (?)",
+      "espaco": "Parque Anhembi",
+      "link": "https://www.eventseye.com/fairs/f-bfshow-brazilian-footwear-show-30290-1.html",
+      "local": {
+        "nome": "Parque Anhembi",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "dataAproximada": true,
+      "periodicidade": "twice a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 47,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Nacional"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 0,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 1,
+      "faltamDias": 148,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4754,7 +4756,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 149,
+      "faltamDias": 148,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4790,7 +4792,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 149,
+      "faltamDias": 148,
       "janela": "ideal",
       "acionavel": false
     },
@@ -4857,7 +4859,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 151,
+      "faltamDias": 150,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4923,7 +4925,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 152,
+      "faltamDias": 151,
       "janela": "ideal",
       "acionavel": true
     },
@@ -4989,7 +4991,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 5,
-      "faltamDias": 152,
+      "faltamDias": 151,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5025,7 +5027,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 155,
+      "faltamDias": 154,
       "janela": "ideal",
       "acionavel": false
     },
@@ -5061,7 +5063,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 156,
+      "faltamDias": 155,
       "janela": "ideal",
       "acionavel": false
     },
@@ -5123,7 +5125,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 160,
+      "faltamDias": 159,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5159,7 +5161,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 163,
+      "faltamDias": 162,
       "janela": "ideal",
       "acionavel": false
     },
@@ -5222,7 +5224,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 165,
+      "faltamDias": 164,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5289,7 +5291,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 166,
+      "faltamDias": 165,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5355,7 +5357,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 166,
+      "faltamDias": 165,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5420,7 +5422,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 166,
+      "faltamDias": 165,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5482,7 +5484,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 166,
+      "faltamDias": 165,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5544,7 +5546,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 169,
+      "faltamDias": 168,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5606,13 +5608,13 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 170,
+      "faltamDias": 169,
       "janela": "ideal",
       "acionavel": true
     },
     {
       "id": "expo-center-norte:celebrashow|2027-05-30",
-      "nome": "CELEBRA SHOW 2027",
+      "nome": "CELEBRA SHOW",
       "descricao": "A Celebra Show é uma feira de negócios B2B (Business-to-Business), ou seja, voltada ao comércio entre empresas, e deste modo, entre o público apto a visitar o evento é composto apenas por lojistas com CNPJ ativo e profissionais do setor que possam comprovar atuação. Você irá encontrar expositores do segmento de celebrações, como: Festas, Eventos sociais, Festas sazonais (Natal, Halloween, Páscoa,",
       "dataInicio": "2027-05-30",
       "dataFim": "2027-05-30",
@@ -5668,7 +5670,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 178,
+      "faltamDias": 177,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5734,7 +5736,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 180,
+      "faltamDias": 179,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5798,7 +5800,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 180,
+      "faltamDias": 179,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5860,7 +5862,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 180,
+      "faltamDias": 179,
       "janela": "ideal",
       "acionavel": true
     },
@@ -5927,13 +5929,408 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
+      "faltamDias": 186,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:fcecosmetique|2027-06-08",
+      "nome": "FCE COSMETIQUE",
+      "descricao": "International Trade Fair of Technology for the Cosmetic Industry. FCE Cosmetique is the leading business fair for the cosmetics industry in Latin America",
+      "dataInicio": "2027-06-08",
+      "dataFim": "2027-06-10",
+      "textoData": "06/08/2027 3 days",
+      "espaco": "São Paulo Expo Exhibition & Convention Center",
+      "link": "https://www.eventseye.com/fairs/f-fce-cosmetique-6462-1.html",
+      "local": {
+        "nome": "São Paulo Expo Exhibition & Convention Center",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 52,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "América Latina",
+        "Internacional"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 3,
+      "faltamDias": 186,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:fcepharma|2027-06-08",
+      "nome": "FCE PHARMA",
+      "descricao": "International Trade Fair of Technology for the Pharmaceutical Industry. FCE Pharma is the leading trade show for the pharmaceutical industry in Latin America",
+      "dataInicio": "2027-06-08",
+      "dataFim": "2027-06-10",
+      "textoData": "06/08/2027 3 days",
+      "espaco": "São Paulo Expo Exhibition & Convention Center",
+      "link": "https://www.eventseye.com/fairs/f-fce-pharma-960-1.html",
+      "local": {
+        "nome": "São Paulo Expo Exhibition & Convention Center",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 72,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Principal do setor",
+        "América Latina",
+        "Internacional"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 20,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 20,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 3,
+      "faltamDias": 186,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:infrafm|2027-06-08",
+      "nome": "INFRA FM",
+      "descricao": "Infra FM The leading hub for Facility, Property, and Workplace Management in Latin America",
+      "dataInicio": "2027-06-08",
+      "dataFim": "2027-06-10",
+      "textoData": "06/08/2027 3 days",
+      "espaco": "Expo Center Norte",
+      "link": "https://www.eventseye.com/fairs/f-infra-fm-33356-1.html",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 40,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Evento",
+      "sinais": [
+        "América Latina"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 10,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 3,
+      "faltamDias": 186,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:biobrazilfairbiofachlatinamerica|2027-06-09",
+      "nome": "BIOBRAZIL FAIR + BIOFACH LATIN AMERICA",
+      "descricao": "BIO BRAZIL FAIR + BIOFACH AMERICA LATINA is the Latin America’s leading trade fair for organic products. An universe of opportunities for customers, suppliers, partners and consumers",
+      "dataInicio": "2027-06-09",
+      "dataFim": "2027-06-12",
+      "textoData": "06/09/2027 4 days",
+      "espaco": "Parque Anhembi",
+      "link": "https://www.eventseye.com/fairs/f-biobrazil-fair-biofach-latin-america-28048-1.html",
+      "local": {
+        "nome": "Parque Anhembi",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 55,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "América Latina",
+        "Brasil"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 187,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:biofachamericalatina|2027-06-09",
+      "nome": "BIOFACH AMERICA LATINA",
+      "descricao": "The BIO BRAZIL FAIR | BIOFACH AMÉRICA LATINA is the most important event in the organic market in Brazil and Latin America. From food to beverages, fashion, cosmetics, hygiene products and services, all recognized and certified organic",
+      "dataInicio": "2027-06-09",
+      "dataFim": "2027-06-12",
+      "textoData": "06/09/2027 4 days",
+      "espaco": "Parque Anhembi",
+      "link": "https://www.eventseye.com/fairs/f-biofach-america-latina-9945-1.html",
+      "local": {
+        "nome": "Parque Anhembi",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 55,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "América Latina",
+        "Brasil"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 187,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:naturaltech|2027-06-09",
+      "nome": "NATURALTECH",
+      "descricao": "Food Products, Supplements and Health Fair. Naturaltech is Latin America’s largest natural products fair and is a major event for an industry that continues to show very strong growth",
+      "dataInicio": "2027-06-09",
+      "dataFim": "2027-06-12",
+      "textoData": "06/09/2027 4 days",
+      "espaco": "Parque Anhembi",
+      "link": "https://www.eventseye.com/fairs/f-naturaltech-28049-1.html",
+      "local": {
+        "nome": "Parque Anhembi",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 55,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "América Latina"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
       "faltamDias": 187,
       "janela": "planejamento",
       "acionavel": true
     },
     {
       "id": "expo-center-norte:cooptechcredito|2027-06-09",
-      "nome": "Cooptech Crédito 2027",
+      "nome": "Cooptech Crédito",
       "descricao": "O Cooptech Crédito é o maior congresso independente do cooperativismo financeiro. Reúne profissionais e lideranças de cooperativas de crédito de todo o Brasil em dois dias de conteúdo, com plenária e três palcos paralelos, casos práticos e especialistas do mercado, para debater estratégia, gestão e tecnologia no setor.",
       "dataInicio": "2027-06-09",
       "dataFim": "2027-06-10",
@@ -5993,7 +6390,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 188,
+      "faltamDias": 187,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6055,7 +6452,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 193,
+      "faltamDias": 192,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6121,7 +6518,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 195,
+      "faltamDias": 194,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6187,13 +6584,13 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 197,
+      "faltamDias": 196,
       "janela": "planejamento",
       "acionavel": true
     },
     {
       "id": "expo-center-norte:circuitodoutorie|2027-06-18",
-      "nome": "Circuito Doutor-IE 2027",
+      "nome": "Circuito Doutor-IE",
       "descricao": "O Circuito Doutor-IE é um evento técnico automotivo voltado a reparadores, gestores e demais profissionais do setor. Seu objetivo é contribuir para o desenvolvimento do setor, elevando o nível técnico dos reparadores e profissionalizando a gestão das oficinas.",
       "dataInicio": "2027-06-18",
       "dataFim": "2027-06-20",
@@ -6249,13 +6646,143 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 197,
+      "faltamDias": 196,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:fispaltecnologia|2027-06-22",
+      "nome": "FISPAL TECNOLOGIA",
+      "descricao": "International Packaging, Processing and Logistics Trade Show for the Food and Beverage Industries",
+      "dataInicio": "2027-06-22",
+      "dataFim": "2027-06-25",
+      "textoData": "06/22/2027 4 days",
+      "espaco": "São Paulo Expo Exhibition & Convention Center",
+      "link": "https://www.eventseye.com/fairs/f-fispal-tecnologia-16123-1.html",
+      "local": {
+        "nome": "São Paulo Expo Exhibition & Convention Center",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 54,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Internacional"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 24,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 24,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 200,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:tecnocarne|2027-06-22",
+      "nome": "TECNOCARNE",
+      "descricao": "International Technology Fair for the Meat Industry. TecnoCarne is recognized as the main event in the animal protein sector, showcasing innovations, technologies and trends that shape the future of the market",
+      "dataInicio": "2027-06-22",
+      "dataFim": "2027-06-25",
+      "textoData": "06/22/2027 4 days",
+      "espaco": "São Paulo Expo Exhibition & Convention Center",
+      "link": "https://www.eventseye.com/fairs/f-tecnocarne-16127-1.html",
+      "local": {
+        "nome": "São Paulo Expo Exhibition & Convention Center",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "every 2 years",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 54,
+      "faixa": "medio",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Internacional"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 24,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 24,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 200,
       "janela": "planejamento",
       "acionavel": true
     },
     {
       "id": "expo-center-norte:smartcitybusinesscongress|2027-06-22",
-      "nome": "Smart City Business Congress 2027",
+      "nome": "Smart City Business Congress",
       "descricao": "O encontro que conecta lideranças, soluções e oportunidades para transformar desafios urbanos em resultados concretos.",
       "dataInicio": "2027-06-22",
       "dataFim": "2027-06-23",
@@ -6311,7 +6838,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 201,
+      "faltamDias": 200,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6376,7 +6903,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 201,
+      "faltamDias": 200,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6442,7 +6969,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 202,
+      "faltamDias": 201,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6508,7 +7035,7 @@
       "mercado": 22,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 209,
+      "faltamDias": 208,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6574,7 +7101,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 222,
+      "faltamDias": 221,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6639,7 +7166,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 243,
+      "faltamDias": 242,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6704,7 +7231,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 243,
+      "faltamDias": 242,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6766,7 +7293,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 2,
-      "faltamDias": 243,
+      "faltamDias": 242,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6829,7 +7356,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 245,
+      "faltamDias": 244,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6894,7 +7421,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 245,
+      "faltamDias": 244,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -6960,7 +7487,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 249,
+      "faltamDias": 248,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7023,7 +7550,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 6,
-      "faltamDias": 250,
+      "faltamDias": 249,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7088,13 +7615,13 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 250,
+      "faltamDias": 249,
       "janela": "planejamento",
       "acionavel": true
     },
     {
       "id": "expo-center-norte:abcasafairagosto|2027-08-11",
-      "nome": "ABCASA FAIR AGOSTO 2027",
+      "nome": "ABCASA FAIR AGOSTO",
       "descricao": "A ABCasa Fair é a maior feira B2B de Casa e Decoração da América Latina. Voltada exclusivamente para lojistas e profissionais do setor, o evento reúne em um só lugar os grandes fornecedores de Decoração, Papelaria, Presentes Criativos, Utilidades Domésticas, Festas, Flores Permanentes e Têxtil para Casa.",
       "dataInicio": "2027-08-11",
       "dataFim": "2027-08-14",
@@ -7153,7 +7680,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 251,
+      "faltamDias": 250,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7219,7 +7746,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 257,
+      "faltamDias": 256,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7284,7 +7811,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 10,
-      "faltamDias": 274,
+      "faltamDias": 273,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7349,7 +7876,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 292,
+      "faltamDias": 291,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7414,7 +7941,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 293,
+      "faltamDias": 292,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7479,7 +8006,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 293,
+      "faltamDias": 292,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7515,7 +8042,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 317,
+      "faltamDias": 316,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7580,7 +8107,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 320,
+      "faltamDias": 319,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7645,7 +8172,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 320,
+      "faltamDias": 319,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7710,7 +8237,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 321,
+      "faltamDias": 320,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7774,7 +8301,70 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 327,
+      "faltamDias": 326,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:hfnhotelfoodnordeste|2027-11-03",
+      "nome": "HFN - HOTEL & FOOD NORDESTE",
+      "descricao": "Trade fair for providers of services, technologies and products to the hotel and catering industry. HFN - HOTEL & FOOD NORDESTE brings together the entire production chain of lodging and food services for connections, knowledge, and great opportunities",
+      "dataInicio": "2027-11-03",
+      "dataFim": "2027-11-05",
+      "textoData": "11/03/2027 3 days",
+      "espaco": "Centro de Convenções de Pernambuco",
+      "link": "https://www.eventseye.com/fairs/f-hfn-hotel-food-nordeste-27663-1.html",
+      "local": {
+        "nome": "Centro de Convenções de Pernambuco",
+        "cidade": "Olinda",
+        "uf": "PE"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 33,
+      "faixa": "baixo",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 6,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 0,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 5,
+          "teto": 8
+        }
+      ],
+      "porte": 6,
+      "alcance": 0,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 3,
+      "faltamDias": 334,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -7810,7 +8400,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 343,
+      "faltamDias": 342,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7846,7 +8436,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 345,
+      "faltamDias": 344,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7882,7 +8472,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 350,
+      "faltamDias": 349,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7918,7 +8508,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 352,
+      "faltamDias": 351,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7954,7 +8544,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 378,
+      "faltamDias": 377,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -7990,7 +8580,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 380,
+      "faltamDias": 379,
       "janela": "planejamento",
       "acionavel": false
     },
@@ -8055,7 +8645,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 3,
-      "faltamDias": 467,
+      "faltamDias": 466,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8122,7 +8712,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 485,
+      "faltamDias": 484,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8186,7 +8776,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 1,
-      "faltamDias": 485,
+      "faltamDias": 484,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8249,7 +8839,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 488,
+      "faltamDias": 487,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8314,7 +8904,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 9,
-      "faltamDias": 513,
+      "faltamDias": 512,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8377,7 +8967,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 607,
+      "faltamDias": 606,
       "janela": "planejamento",
       "acionavel": true
     },
@@ -8442,7 +9032,7 @@
       "mercado": 0,
       "publicoEstimado": null,
       "diasDeEvento": 4,
-      "faltamDias": 628,
+      "faltamDias": 627,
       "janela": "planejamento",
       "acionavel": true
     }
