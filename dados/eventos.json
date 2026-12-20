@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-20T04:01:34.926Z",
+  "atualizadoEm": "2026-12-20T16:59:04.829Z",
   "totalEventos": 151,
   "fontes": [
     {
       "id": "distrito-anhembi",
       "fonte": "Distrito Anhembi",
       "eventos": 2,
-      "ms": 4908,
+      "ms": 4879,
       "erro": "Nenhum evento lido (site bloqueou a coleta ou mudou de layout)",
       "reaproveitados": 2,
       "desatualizadaDesde": "2026-11-24T20:05:19.976Z"
@@ -15,35 +15,37 @@
       "id": "eventseye",
       "fonte": "EventsEye (feiras no Brasil)",
       "eventos": 90,
-      "ms": 20492,
+      "ms": 20015,
       "erro": null
     },
     {
       "id": "expo-center-norte",
       "fonte": "Expo Center Norte",
       "eventos": 14,
-      "ms": 853,
+      "ms": 762,
       "erro": null
     },
     {
       "id": "pro-magno",
       "fonte": "Pro Magno Centro de Eventos",
       "eventos": 45,
-      "ms": 2014,
-      "erro": null
+      "ms": 1294,
+      "erro": "Nenhum evento lido (site bloqueou a coleta ou mudou de layout)",
+      "reaproveitados": 45,
+      "desatualizadaDesde": "2026-12-20T04:01:34.926Z"
     },
     {
       "id": "sao-paulo-expo",
       "fonte": "São Paulo Expo",
       "eventos": 4,
-      "ms": 2572,
+      "ms": 3894,
       "erro": null
     },
     {
       "id": "transamerica-expo",
       "fonte": "Transamerica Expo Center",
       "eventos": 7,
-      "ms": 1494,
+      "ms": 1060,
       "erro": null
     }
   ],
@@ -3004,74 +3006,6 @@
       "acionavel": true
     },
     {
-      "id": "eventseye:expoabioptica|2027-04-01",
-      "nome": "EXPO ABIOPTICA",
-      "descricao": "Expo Abióptica is one of the largest events in the Optical & Eyewear sector in Latin America. It gathers the representatives of the global optics industry to present the full range of new products, innovations and trends to market professionals",
-      "dataInicio": "2027-04-01",
-      "dataFim": "2027-04-01",
-      "textoData": "April 2027 (?)",
-      "espaco": "Expo Center Norte",
-      "link": "https://www.eventseye.com/fairs/f-expo-abioptica-17263-1.html",
-      "local": {
-        "nome": "Expo Center Norte",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "dataAproximada": true,
-      "periodicidade": "once a year",
-      "fonte": {
-        "id": "eventseye",
-        "nome": "EventsEye (feiras no Brasil)",
-        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
-        "agregador": true
-      },
-      "fonteDominio": "eventseye.com",
-      "score": 71,
-      "faixa": "alto",
-      "confianca": "alta",
-      "tipo": "Feira",
-      "sinais": [
-        "Maior do segmento",
-        "América Latina",
-        "Internacional"
-      ],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 24,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 25,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 22,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 0,
-          "teto": 8
-        }
-      ],
-      "porte": 24,
-      "alcance": 25,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 1,
-      "faltamDias": 102,
-      "janela": "ideal",
-      "acionavel": true
-    },
-    {
       "id": "pro-magno:eventosocialprivado|2027-04-03",
       "nome": "EVENTO SOCIAL PRIVADO",
       "descricao": "",
@@ -3363,6 +3297,73 @@
       "publicoEstimado": null,
       "diasDeEvento": 3,
       "faltamDias": 107,
+      "janela": "ideal",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:expoabioptica|2027-04-07",
+      "nome": "EXPO ABIOPTICA",
+      "descricao": "Expo Abióptica is one of the largest events in the Optical & Eyewear sector in Latin America. It gathers the representatives of the global optics industry to present the full range of new products, innovations and trends to market professionals",
+      "dataInicio": "2027-04-07",
+      "dataFim": "2027-04-10",
+      "textoData": "04/07/2027 4 days",
+      "espaco": "Expo Center Norte",
+      "link": "https://www.eventseye.com/fairs/f-expo-abioptica-17263-1.html",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 79,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Maior do segmento",
+        "América Latina",
+        "Internacional"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 24,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 25,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 24,
+      "alcance": 25,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 108,
       "janela": "ideal",
       "acionavel": true
     },
@@ -8562,70 +8563,6 @@
       "acionavel": true
     },
     {
-      "id": "eventseye:feicap|2028-04-01",
-      "nome": "FEICAP",
-      "descricao": "Industrial, Commercial and Agricultural Exhibition. Commerce, industry, services, agriculture, entertainment, culture and leisure",
-      "dataInicio": "2028-04-01",
-      "dataFim": "2028-04-01",
-      "textoData": "April 2028 (?)",
-      "espaco": "Egon Júlio Goelzer Exhibition Park",
-      "link": "https://www.eventseye.com/fairs/f-feicap-27635-1.html",
-      "local": {
-        "nome": "Egon Júlio Goelzer Exhibition Park",
-        "cidade": "Três Passos",
-        "uf": "RS"
-      },
-      "dataAproximada": true,
-      "periodicidade": "every 2 years",
-      "fonte": {
-        "id": "eventseye",
-        "nome": "EventsEye (feiras no Brasil)",
-        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
-        "agregador": true
-      },
-      "fonteDominio": "eventseye.com",
-      "score": 10,
-      "faixa": "baixo",
-      "confianca": "alta",
-      "tipo": "Evento",
-      "sinais": [],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 0,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 0,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 10,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 0,
-          "teto": 8
-        }
-      ],
-      "porte": 0,
-      "alcance": 0,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 1,
-      "faltamDias": 468,
-      "janela": "planejamento",
-      "acionavel": true
-    },
-    {
       "id": "eventseye:agrestetex|2028-04-04",
       "nome": "AGRESTE TEX",
       "descricao": "Trade fair for players in the textile and clothing market, AGRESTE TEX is considered the main textile and clothing fair in the Agreste region of Pernambuco",
@@ -8685,6 +8622,69 @@
       "publicoEstimado": null,
       "diasDeEvento": 4,
       "faltamDias": 471,
+      "janela": "planejamento",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:feicap|2028-04-18",
+      "nome": "FEICAP",
+      "descricao": "Industrial, Commercial and Agricultural Exhibition. Commerce, industry, services, agriculture, entertainment, culture and leisure",
+      "dataInicio": "2028-04-18",
+      "dataFim": "2028-04-23",
+      "textoData": "04/18/2028 6 days",
+      "espaco": "Egon Júlio Goelzer Exhibition Park",
+      "link": "https://www.eventseye.com/fairs/f-feicap-27635-1.html",
+      "local": {
+        "nome": "Egon Júlio Goelzer Exhibition Park",
+        "cidade": "Três Passos",
+        "uf": "RS"
+      },
+      "periodicidade": "every 2 years",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 18,
+      "faixa": "baixo",
+      "confianca": "alta",
+      "tipo": "Evento",
+      "sinais": [],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 0,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 0,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 10,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 0,
+      "mercado": 0,
+      "publicoEstimado": null,
+      "diasDeEvento": 6,
+      "faltamDias": 485,
       "janela": "planejamento",
       "acionavel": true
     },
