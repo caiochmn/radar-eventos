@@ -1,49 +1,49 @@
 {
-  "atualizadoEm": "2026-12-21T04:34:05.689Z",
+  "atualizadoEm": "2026-12-21T20:53:46.163Z",
   "totalEventos": 150,
   "fontes": [
     {
       "id": "distrito-anhembi",
       "fonte": "Distrito Anhembi",
-      "eventos": 2,
-      "ms": 4963,
+      "eventos": 1,
+      "ms": 5148,
       "erro": "Nenhum evento lido (site bloqueou a coleta ou mudou de layout)",
-      "reaproveitados": 2,
+      "reaproveitados": 1,
       "desatualizadaDesde": "2026-11-24T20:05:19.976Z"
     },
     {
       "id": "eventseye",
       "fonte": "EventsEye (feiras no Brasil)",
       "eventos": 90,
-      "ms": 20614,
+      "ms": 19615,
       "erro": null
     },
     {
       "id": "expo-center-norte",
       "fonte": "Expo Center Norte",
-      "eventos": 14,
-      "ms": 803,
+      "eventos": 13,
+      "ms": 974,
       "erro": null
     },
     {
       "id": "pro-magno",
       "fonte": "Pro Magno Centro de Eventos",
       "eventos": 45,
-      "ms": 2567,
+      "ms": 6951,
       "erro": null
     },
     {
       "id": "sao-paulo-expo",
       "fonte": "São Paulo Expo",
       "eventos": 4,
-      "ms": 2045,
+      "ms": 2489,
       "erro": null
     },
     {
       "id": "transamerica-expo",
       "fonte": "Transamerica Expo Center",
       "eventos": 7,
-      "ms": 1522,
+      "ms": 1506,
       "erro": null
     }
   ],
