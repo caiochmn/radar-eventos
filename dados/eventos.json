@@ -1,12 +1,12 @@
 {
-  "atualizadoEm": "2026-12-31T05:29:06.116Z",
-  "totalEventos": 151,
+  "atualizadoEm": "2026-12-31T19:37:57.610Z",
+  "totalEventos": 150,
   "fontes": [
     {
       "id": "distrito-anhembi",
       "fonte": "Distrito Anhembi",
       "eventos": 0,
-      "ms": 4853,
+      "ms": 4952,
       "erro": "Nenhum evento lido (site bloqueou a coleta ou mudou de layout)",
       "reaproveitados": 0,
       "desatualizadaDesde": null
@@ -14,36 +14,36 @@
     {
       "id": "eventseye",
       "fonte": "EventsEye (feiras no Brasil)",
-      "eventos": 91,
-      "ms": 19621,
+      "eventos": 92,
+      "ms": 20571,
       "erro": null
     },
     {
       "id": "expo-center-norte",
       "fonte": "Expo Center Norte",
       "eventos": 14,
-      "ms": 1234,
+      "ms": 1362,
       "erro": null
     },
     {
       "id": "pro-magno",
       "fonte": "Pro Magno Centro de Eventos",
       "eventos": 45,
-      "ms": 3133,
+      "ms": 2448,
       "erro": null
     },
     {
       "id": "sao-paulo-expo",
       "fonte": "São Paulo Expo",
       "eventos": 4,
-      "ms": 1444,
+      "ms": 1361,
       "erro": null
     },
     {
       "id": "transamerica-expo",
       "fonte": "Transamerica Expo Center",
       "eventos": 7,
-      "ms": 956,
+      "ms": 1474,
       "erro": null
     }
   ],
@@ -1218,7 +1218,7 @@
       "descricao": "EFN - EXPO FRANQUIAS NORDESTE is the official Franchise Fair of the North and Northeast of Brazil for entrepreneurs, franchise professionals, suppliers, franchisees, consultants... Opportunities for networking and business expansion",
       "dataInicio": "2027-03-01",
       "dataFim": "2027-03-01",
-      "textoData": "March 2027 (?)",
+      "textoData": "March 2027",
       "espaco": "Shopping RioMar",
       "link": "https://www.eventseye.com/fairs/f-efn-expo-franquias-nordeste-27632-1.html",
       "local": {
@@ -4345,72 +4345,6 @@
       "acionavel": true
     },
     {
-      "id": "eventseye:febratextilbrazil|2027-05-01",
-      "nome": "FEBRATÊXTIL BRAZIL",
-      "descricao": "FebraTêxtil is Brazil’s Premier Textile & Apparel Sourcing Event. The essential B2B meeting point where the entire supply chain meets in one place. Discover leading suppliers of knits, fabrics and textile accessories from Brazil",
-      "dataInicio": "2027-05-01",
-      "dataFim": "2027-05-01",
-      "textoData": "May 2027 (?)",
-      "espaco": "Expo Center Norte",
-      "link": "https://www.eventseye.com/fairs/f-febratextil-brazil-33841-1.html",
-      "local": {
-        "nome": "Expo Center Norte",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "dataAproximada": true,
-      "periodicidade": "once a year",
-      "fonte": {
-        "id": "eventseye",
-        "nome": "EventsEye (feiras no Brasil)",
-        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
-        "agregador": true
-      },
-      "fonteDominio": "eventseye.com",
-      "score": 24,
-      "faixa": "baixo",
-      "confianca": "alta",
-      "tipo": "Evento",
-      "sinais": [
-        "Brasil"
-      ],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 0,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 14,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 10,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 0,
-          "teto": 8
-        }
-      ],
-      "porte": 0,
-      "alcance": 14,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 1,
-      "faltamDias": 121,
-      "janela": "ideal",
-      "acionavel": true
-    },
-    {
       "id": "pro-magno:eventosocialprivado|2027-05-01",
       "nome": "EVENTO SOCIAL PRIVADO",
       "descricao": "",
@@ -5587,70 +5521,6 @@
       "acionavel": true
     },
     {
-      "id": "eventseye:fispaltecnologianordeste|2027-06-01",
-      "nome": "FISPAL TECNOLOGIA NORDESTE",
-      "descricao": "Packaging, Processing and Logistics Trade Show for the Food and Beverage Industries",
-      "dataInicio": "2027-06-01",
-      "dataFim": "2027-06-01",
-      "textoData": "June 2027 (?)",
-      "espaco": "São Paulo Expo Exhibition & Convention Center",
-      "link": "https://www.eventseye.com/fairs/f-fispal-tecnologia-nordeste-16124-1.html",
-      "local": {
-        "nome": "São Paulo Expo Exhibition & Convention Center",
-        "cidade": "São Paulo",
-        "uf": "SP"
-      },
-      "dataAproximada": true,
-      "periodicidade": "once a year",
-      "fonte": {
-        "id": "eventseye",
-        "nome": "EventsEye (feiras no Brasil)",
-        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
-        "agregador": true
-      },
-      "fonteDominio": "eventseye.com",
-      "score": 22,
-      "faixa": "baixo",
-      "confianca": "alta",
-      "tipo": "Feira",
-      "sinais": [],
-      "componentes": [
-        {
-          "rotulo": "Porte",
-          "valor": 0,
-          "teto": 45
-        },
-        {
-          "rotulo": "Alcance",
-          "valor": 0,
-          "teto": 25
-        },
-        {
-          "rotulo": "Organizador",
-          "valor": 0,
-          "teto": 28
-        },
-        {
-          "rotulo": "Tipo de evento",
-          "valor": 22,
-          "teto": 25
-        },
-        {
-          "rotulo": "Duração",
-          "valor": 0,
-          "teto": 8
-        }
-      ],
-      "porte": 0,
-      "alcance": 0,
-      "mercado": 0,
-      "publicoEstimado": null,
-      "diasDeEvento": 1,
-      "faltamDias": 152,
-      "janela": "ideal",
-      "acionavel": true
-    },
-    {
       "id": "pro-magno:expoelevador|2027-06-01",
       "nome": "EXPO ELEVADOR",
       "descricao": "",
@@ -6817,6 +6687,73 @@
       "diasDeEvento": 3,
       "faltamDias": 174,
       "janela": "ideal",
+      "acionavel": true
+    },
+    {
+      "id": "eventseye:abffranchisingexpo|2027-06-30",
+      "nome": "ABF FRANCHISING EXPO",
+      "descricao": "International Franchising Expo in Brazil. Lots of content, with free lectures on various topics associated with the franchise market in Brazil. Micro Franchise space. An exclusive environment decided to Startups",
+      "dataInicio": "2027-06-30",
+      "dataFim": "2027-07-03",
+      "textoData": "06/30/2027 4 days",
+      "espaco": "Expo Center Norte",
+      "link": "https://www.eventseye.com/fairs/f-abf-franchising-expo-5919-1.html",
+      "local": {
+        "nome": "Expo Center Norte",
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      "periodicidade": "once a year",
+      "fonte": {
+        "id": "eventseye",
+        "nome": "EventsEye (feiras no Brasil)",
+        "url": "https://www.eventseye.com/fairs/c1_trade-shows_brazil.html",
+        "agregador": true
+      },
+      "fonteDominio": "eventseye.com",
+      "score": 76,
+      "faixa": "alto",
+      "confianca": "alta",
+      "tipo": "Feira",
+      "sinais": [
+        "Internacional",
+        "Brasil",
+        "Rede de franquias"
+      ],
+      "componentes": [
+        {
+          "rotulo": "Porte",
+          "valor": 0,
+          "teto": 45
+        },
+        {
+          "rotulo": "Alcance",
+          "valor": 24,
+          "teto": 25
+        },
+        {
+          "rotulo": "Organizador",
+          "valor": 22,
+          "teto": 28
+        },
+        {
+          "rotulo": "Tipo de evento",
+          "valor": 22,
+          "teto": 25
+        },
+        {
+          "rotulo": "Duração",
+          "valor": 8,
+          "teto": 8
+        }
+      ],
+      "porte": 0,
+      "alcance": 24,
+      "mercado": 22,
+      "publicoEstimado": null,
+      "diasDeEvento": 4,
+      "faltamDias": 181,
+      "janela": "planejamento",
       "acionavel": true
     },
     {
